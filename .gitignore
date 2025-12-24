@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+node_modules/
+dist/
+.env
+.DS_Store
+*.pkl
+!fake_news_model.pkl
+!tfidf_vectorizer.pkl
+data/
